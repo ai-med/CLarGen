@@ -237,7 +237,7 @@ CLarGen/
 
 ## Contacts
 
-For any questions, please contact: Tom Maye-Lasserre and Yitong Li (yitong_li@tum.de)
+For any questions, please contact: Tom Maye-Lasserre and Yitong Li (yi_tong.li@tum.de)
 
 
 ## Acknowledgements
